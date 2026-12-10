@@ -5,7 +5,7 @@ La organización reúne los proyectos, herramientas y recursos relacionados con 
 
 ## Qué hacemos
 
-FunshiEngine es una organización de desarrollo de herramientas y motores para juegos. Mantenemos un motor escrito en C++17 cuyo núcleo no depende de ninguna API gráfica, junto con una terminal (CLI), un asistente de escritorio y un agente de código que operan sobre él.
+FunshiEngine es una organización de desarrollo de herramientas y motores para juegos. Mantenemos un motor escrito en C++17 cuyo núcleo no depende de ninguna API gráfica, junto con un generador de assets, una terminal (CLI), un servidor MCP en preparación, un asistente de escritorio y un agente de código que operan sobre él.
 
 ## Repositorios
 
@@ -15,15 +15,20 @@ FunshiEngine es una organización de desarrollo de herramientas y motores para j
 | [FunshiEngineOpenGL](https://github.com/FunshiEngine/FunshiEngineOpenGL) | Backend render OpenGL | Activo | C++17, OpenGL |
 | [FunshiEngineVulkan](https://github.com/FunshiEngine/FunshiEngineVulkan) | Backend render Vulkan | Activo | C++17, Vulkan |
 | [FunshiEngineDirectX](https://github.com/FunshiEngine/FunshiEngineDirectX) | Backend render DirectX | Inestable / en preparación | C++ |
+| [FunshiEngineEditor](https://github.com/FunshiEngine/FunshiEngineEditor) | Editor gráfico independiente | Inestable / migrando y refactorizando | C++17, CMake, Dear ImGui, OpenGL |
 | [FunshiEngineKromax](https://github.com/FunshiEngine/FunshiEngineKromax) | — | Inestable / en preparación | C++ |
+| [FunshiEngineAssets](https://github.com/FunshiEngine/FunshiEngineAssets) | Generación e inspección de assets | Activo | C++17, CMake, nlohmann/json, miniz, stb |
 | [FunshiEngineCLI](https://github.com/FunshiEngine/FunshiEngineCLI) | Terminal JSON + TUI | Activo | C++17, CMake, nlohmann/json, FTXUI |
+| [FunshiEngineMCP](https://github.com/FunshiEngine/FunshiEngineMCP) | Servidor MCP (Model Context Protocol) | En planificación / preparación | MCP, JSON-RPC |
 | [FunshiEngineAI](https://github.com/FunshiEngine/FunshiEngineAI) | Asistente de escritorio | Activo | Kotlin |
 | [Silvy](https://github.com/FunshiEngine/Silvy) | Agente de código | Activo | C++17, llama.cpp, cpp-httplib |
 | [WebSite](https://github.com/FunshiEngine/WebSite) | Sitio de la organización | Activo | Astro, Node.js |
 
 ## Tecnologías
-- **C++**
+- **C++17**
+- **Kotlin**
 - **Java**
+- **Rust**
 - **OpenGL**
 - **Vulkan**
 
