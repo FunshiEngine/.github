@@ -12,8 +12,8 @@ FunshiEngine es una organización de desarrollo de herramientas y motores para j
 | Repositorio | Rol | Estado | Stack |
 |-------------|-----|--------|-------|
 | [FunshiEngineCore](https://github.com/FunshiEngine/FunshiEngineCore) | Núcleo del motor | Activo | C++17, CMake, Dear ImGui, Bullet, Assimp |
-| [FunshiEngineOpenGL](https://github.com/FunshiEngine/FunshiEngineOpenGL) | Backend render OpenGL | Activo | C++17, OpenGL |
-| [FunshiEngineVulkan](https://github.com/FunshiEngine/FunshiEngineVulkan) | Backend render Vulkan | Activo | C++17, Vulkan |
+| [FunshiEngineOpenGL](https://github.com/FunshiEngine/FunshiEngineOpenGL) | Motor y editor sobre OpenGL (escritorio y Android) | Activo | C++17, OpenGL 3.3, OpenGL ES 3.0, CMake |
+| [FunshiEngineVulkan](https://github.com/FunshiEngine/FunshiEngineVulkan) | Motor sobre Vulkan | Activo | C++17, Vulkan, CMake |
 | [FunshiEngineDirectX](https://github.com/FunshiEngine/FunshiEngineDirectX) | Backend render DirectX | Inestable / en preparación | C++ |
 | [FunshiEngineEditor](https://github.com/FunshiEngine/FunshiEngineEditor) | Editor gráfico independiente | Inestable / migrando y refactorizando | C++17, CMake, Dear ImGui, OpenGL |
 | [FunshiEngineKromax](https://github.com/FunshiEngine/FunshiEngineKromax) | — | Inestable / en preparación | C++ |
@@ -21,7 +21,7 @@ FunshiEngine es una organización de desarrollo de herramientas y motores para j
 | [FunshiEngineSceneSerialization](https://github.com/FunshiEngine/FunshiEngineSceneSerialization) | Lectura y escritura de escenas y prefabs | Activo | C++17, CMake, nlohmann/json |
 | [FunshiEngineCLI](https://github.com/FunshiEngine/FunshiEngineCLI) | Terminal JSON + TUI | Activo | C++17, CMake, nlohmann/json, FTXUI |
 | [FunshiEngineMCP](https://github.com/FunshiEngine/FunshiEngineMCP) | Servidor MCP (Model Context Protocol) | Activo | C++17, CMake, MCP, JSON-RPC |
-| [FunshiEngineAI](https://github.com/FunshiEngine/FunshiEngineAI) | Asistente de escritorio | Activo | Kotlin |
+| [FunshiEngineAI](https://github.com/FunshiEngine/FunshiEngineAI) | Asistente de escritorio | Activo | Kotlin, Compose Desktop, llama.cpp |
 | [Silvy](https://github.com/FunshiEngine/Silvy) | Agente de código | Activo | C++17, llama.cpp, cpp-httplib |
 | [WebSite](https://github.com/FunshiEngine/WebSite) | Sitio de la organización | Activo | Astro, Node.js |
 
@@ -46,7 +46,7 @@ Las contribuciones son bienvenidas. Antes de realizar cambios importantes, consu
 
 ## Licencia
 
-Los proyectos están bajo [Apache License 2.0](LICENSE). Consulta el archivo `LICENSE` de cada repositorio.
+Los proyectos están bajo [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). Consulta el archivo `LICENSE` de cada repositorio.
 
 ## Contacto
 
