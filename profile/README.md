@@ -5,7 +5,7 @@ La organización reúne los proyectos, herramientas y recursos relacionados con 
 
 ## Qué hacemos
 
-FunshiEngine es una organización de desarrollo de herramientas y motores para juegos. Mantenemos un motor escrito en C++17 cuyo núcleo no depende de ninguna API gráfica, junto con un generador de assets, una terminal (CLI), un servidor MCP en preparación, un asistente de escritorio y un agente de código que operan sobre él.
+FunshiEngine es una organización de desarrollo de herramientas y motores para juegos. Mantenemos un motor escrito en C++17 cuyo núcleo no depende de ninguna API gráfica, junto con un generador de assets, una biblioteca de serialización de escenas, una terminal (CLI), un servidor MCP en preparación, un asistente de escritorio y un agente de código que operan sobre él.
 
 ## Repositorios
 
@@ -18,6 +18,7 @@ FunshiEngine es una organización de desarrollo de herramientas y motores para j
 | [FunshiEngineEditor](https://github.com/FunshiEngine/FunshiEngineEditor) | Editor gráfico independiente | Inestable / migrando y refactorizando | C++17, CMake, Dear ImGui, OpenGL |
 | [FunshiEngineKromax](https://github.com/FunshiEngine/FunshiEngineKromax) | — | Inestable / en preparación | C++ |
 | [FunshiEngineAssets](https://github.com/FunshiEngine/FunshiEngineAssets) | Generación e inspección de assets | Activo | C++17, CMake, nlohmann/json, miniz, stb |
+| [FunshiEngineSceneSerialization](https://github.com/FunshiEngine/FunshiEngineSceneSerialization) | Lectura y escritura de escenas y prefabs | Activo | C++17, CMake, nlohmann/json |
 | [FunshiEngineCLI](https://github.com/FunshiEngine/FunshiEngineCLI) | Terminal JSON + TUI | Activo | C++17, CMake, nlohmann/json, FTXUI |
 | [FunshiEngineMCP](https://github.com/FunshiEngine/FunshiEngineMCP) | Servidor MCP (Model Context Protocol) | En planificación / preparación | MCP, JSON-RPC |
 | [FunshiEngineAI](https://github.com/FunshiEngine/FunshiEngineAI) | Asistente de escritorio | Activo | Kotlin |
