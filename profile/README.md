@@ -55,3 +55,5 @@ Los proyectos están bajo [Apache License 2.0](https://www.apache.org/licenses/L
 Dueño de la organización: [@XGGMasterX](https://github.com/XGGMasterX)
 
 Sitio de la organización: [funshiengine.github.io/WebSite/](https://funshiengine.github.io/WebSite/)
+
+YouTube: [youtube.com/@FunshiEngine](https://www.youtube.com/@FunshiEngine)
